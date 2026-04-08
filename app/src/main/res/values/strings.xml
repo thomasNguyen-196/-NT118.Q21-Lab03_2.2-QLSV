@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Lab03_2.2_</string>
+    <string name="qlsv">quản lý sinh viên</string>
+    <string name="mssv">MSSV</string>
+    <string name="class_vn">LỚP</string>
+    <string name="name_vn">HỌ TÊN</string>
+</resources>
